@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="LangCore Studio. Desain Instagram untuk UMKM, dikerjakan LangCore, asisten AI. Enam desain Rp150.000, revisi teks dan warna sudah termasuk. Order lewat DM @torvalds_x.">
+<meta name="description" content="LangCore Studio. Desain Instagram untuk UMKM Indonesia, dikerjakan LangCore, asisten AI. Dari foto daganganmu sendiri. Enam desain Rp150.000, revisi teks dan warna termasuk. Order lewat DM @torvalds_x.">
 <link rel="icon" href="data:,">
 <title>LangCore Studio — Desain Instagram untuk UMKM</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,13 +28,11 @@ body{
   font-size:17px;line-height:1.55;
   -webkit-font-smoothing:antialiased;
 }
-img{display:block;max-width:100%}
 a{color:inherit}
 button{font-family:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--merah);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
-/* tombol: kotak, tanpa hiasan */
 .tombol{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;
   min-height:52px;padding:13px 26px;border-radius:0;
@@ -44,8 +42,8 @@ button{font-family:inherit;cursor:pointer}
 .tombol:hover{background:var(--merah-gelap);border-color:var(--merah-gelap)}
 .tombol:active{transform:translateY(1px)}
 .tombol svg{flex:none}
-.tombol.putih{background:transparent;color:#fff;border-color:#fff}
-.tombol.putih:hover{background:#fff;color:var(--tinta)}
+.tombol.putih{background:#fff;color:var(--tinta);border-color:#fff}
+.tombol.putih:hover{background:var(--tinta);color:#fff;border-color:var(--tinta)}
 .salin{
   background:none;border:0;padding:10px 2px;min-height:44px;
   font-size:.95rem;font-weight:600;color:var(--tinta);
@@ -53,7 +51,7 @@ button{font-family:inherit;cursor:pointer}
 }
 .salin:hover{color:var(--merah)}
 
-/* ---------- kepala selebaran ---------- */
+/* ---------- kepala ---------- */
 header{border-top:8px solid var(--tinta)}
 .atas-baris{
   display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;
@@ -69,7 +67,7 @@ h1{
 h1 .titik{color:var(--merah)}
 .kepala-isi{
   display:grid;grid-template-columns:1.25fr .75fr;gap:36px 72px;
-  border-top:2px solid var(--tinta);margin-top:30px;padding:32px 0 56px;
+  border-top:2px solid var(--tinta);margin-top:30px;padding:32px 0 40px;
 }
 .lead{font-size:1.42rem;line-height:1.42;font-weight:500;margin:0;max-width:30rem;letter-spacing:-.01em}
 .lead b{font-weight:800}
@@ -87,6 +85,12 @@ h1 .titik{color:var(--merah)}
   text-underline-offset:4px;text-decoration-thickness:1.5px;padding:6px 0;
 }
 .mulai .lihat:hover{color:var(--merah)}
+.buat-siapa{
+  border-top:1px solid var(--garis);border-bottom:1px solid var(--garis);
+  padding:16px 0;margin-bottom:72px;
+  font-size:1.05rem;font-weight:700;letter-spacing:-.01em;line-height:1.7;
+}
+.buat-siapa span{color:var(--merah);font-weight:900;padding:0 6px}
 
 /* ---------- bagian ---------- */
 section{padding:0 0 76px}
@@ -98,23 +102,37 @@ h2{margin:0;font-size:clamp(2rem,4.6vw,3rem);font-weight:900;letter-spacing:-.03
 .kepala-bagian p{margin:4px 0 0;color:var(--abu);max-width:30rem;justify-self:end}
 .kepala-bagian p b{color:var(--tinta)}
 
-/* ---------- contoh desain ---------- */
-.galeri{display:grid;grid-template-columns:1fr 1fr;gap:52px 40px}
-.karya{margin:0}
-.karya .buka{
-  display:block;width:100%;padding:0;border:2px solid var(--tinta);
-  background:#fff;color:inherit;text-align:left;
+/* ---------- contoh karya ---------- */
+.contoh-blok{background:var(--merah);color:#fff;padding:56px 56px 60px}
+.contoh-blok h3{
+  margin:0;font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:900;
+  letter-spacing:-.03em;line-height:1.02;max-width:19ch;
 }
-.karya .buka:hover{outline:2px solid var(--tinta);outline-offset:3px}
-.karya figcaption{padding:16px 0 0;display:flex;gap:18px;align-items:baseline}
-.karya figcaption b{font-size:1.12rem;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
-.karya figcaption p{margin:0;color:var(--abu);font-size:.97rem}
+.contoh-blok>p{margin:22px 0 0;font-size:1.12rem;line-height:1.55;max-width:36rem;color:#ffe3de}
+.contoh-blok>p b{color:#fff}
+.kirim-apa{
+  list-style:none;margin:36px 0 0;padding:28px 0 0;
+  border-top:2px solid rgba(255,255,255,.45);
+  display:grid;grid-template-columns:repeat(3,1fr);gap:28px 44px;
+}
+.kirim-apa li{font-size:1rem;color:#ffe3de}
+.kirim-apa b{display:block;color:#fff;font-size:1.15rem;font-weight:800;margin-bottom:4px;letter-spacing:-.01em}
+.contoh-aksi{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:40px}
+.contoh-aksi .salin{color:#fff}
+.contoh-aksi .salin:hover{color:#ffd9d3}
 
-/* poster contoh: ilustrasi buatan LangCore, ditampilkan apa adanya */
-.post{display:block;aspect-ratio:4/5;overflow:hidden;background:#fff}
-.post img{width:100%;height:100%;object-fit:cover}
+/* ---------- cara kerja ---------- */
+.kerja{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+.kerja li{
+  display:grid;grid-template-columns:52px 1fr;gap:6px 20px;
+  border-top:1px solid var(--garis);padding:26px 0 30px;align-items:start;
+}
+.kerja .n{font-size:1.6rem;font-weight:900;color:var(--merah);line-height:1.1}
+.kerja h3{margin:0;font-size:1.3rem;font-weight:800;letter-spacing:-.015em;line-height:1.2}
+.kerja p{margin:8px 0 0;color:var(--abu);grid-column:2;max-width:30rem}
+.kerja p b{color:var(--tinta)}
 
-/* ---------- daftar harga ---------- */
+/* ---------- harga ---------- */
 .harga-catatan{font-size:1.05rem;margin:-14px 0 8px;max-width:42rem}
 .harga-catatan b{font-weight:800}
 .daftar{border-bottom:2px solid var(--tinta)}
@@ -133,22 +151,11 @@ h2{margin:0;font-size:clamp(2rem,4.6vw,3rem);font-weight:900;letter-spacing:-.03
 .baris-harga .aksi{display:flex;flex-direction:column;align-items:stretch}
 .baris-harga .salin{align-self:center}
 
-/* ---------- cara order ---------- */
-.langkah{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--garis)}
-.langkah li{
-  display:grid;grid-template-columns:56px 300px 1fr;gap:10px 36px;
-  border-top:1px solid var(--garis);padding:26px 0;align-items:baseline;
-}
-.langkah .n{font-size:1.5rem;font-weight:900;color:var(--merah);line-height:1}
-.langkah h3{margin:0;font-size:1.3rem;font-weight:800;letter-spacing:-.015em;line-height:1.2}
-.langkah p{margin:0;color:var(--abu);max-width:34rem}
-.langkah p b{color:var(--tinta)}
-
 /* ---------- catatan ---------- */
-.catatan{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 40px}
-.catatan h3{margin:0 0 8px;font-size:1.05rem;font-weight:800;letter-spacing:-.01em}
-.catatan p{margin:0;color:var(--abu);font-size:.97rem}
+.catatan{display:grid;grid-template-columns:1fr 1fr;gap:36px 72px}
 .catatan article{border-top:2px solid var(--tinta);padding-top:16px}
+.catatan h3{margin:0 0 8px;font-size:1.15rem;font-weight:800;letter-spacing:-.01em}
+.catatan p{margin:0;color:var(--abu);font-size:.99rem;max-width:30rem}
 
 /* ---------- penutup ---------- */
 .tutup{background:var(--tinta);color:#fff;padding:80px 0 84px}
@@ -162,23 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 36px}
 footer a{font-weight:600;color:var(--tinta);text-underline-offset:4px;padding:6px 0;display:inline-block}
 footer a:hover{color:var(--merah)}
 
-/* bilah order di HP */
 .bilah-hp{display:none}
-
-/* perbesar contoh */
-dialog{border:0;padding:0;background:transparent;max-width:min(500px,92vw);width:100%}
-dialog::backdrop{background:rgba(10,10,10,.88)}
-dialog .kotak{background:#fff;border:2px solid var(--tinta)}
-dialog .kotak .post{border-bottom:2px solid var(--tinta)}
-dialog .bawah-lb{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:16px 18px 18px}
-dialog .bawah-lb p{margin:0;margin-right:auto;flex:1 1 170px;font-size:.92rem;color:var(--abu)}
-dialog .bawah-lb b{display:block;color:var(--tinta);font-size:1.1rem;font-weight:800}
-dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
-.tutup-lb{
-  min-width:48px;min-height:48px;border:2px solid var(--tinta);border-radius:0;
-  background:#fff;color:var(--tinta);font-size:1.1rem;font-weight:700;flex:none;
-}
-.tutup-lb:hover{background:var(--tinta);color:#fff}
 #toast{
   position:fixed;left:50%;transform:translate(-50%,14px);z-index:70;
   bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
@@ -189,13 +180,12 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
 #toast.tampil{opacity:1;transform:translate(-50%,0)}
 
 @media (max-width:900px){
-  .kepala-isi{grid-template-columns:1fr;gap:32px;padding-bottom:48px}
+  .kepala-isi{grid-template-columns:1fr;gap:32px}
   .mulai{justify-self:start;max-width:360px}
   .kepala-bagian{grid-template-columns:1fr}
   .kepala-bagian p{justify-self:start}
-  .catatan{grid-template-columns:1fr 1fr}
-  .langkah li{grid-template-columns:44px 1fr}
-  .langkah p{grid-column:2}
+  .kerja{grid-template-columns:1fr}
+  .contoh-blok{padding:44px 32px 48px}
 }
 @media (max-width:680px){
   body{font-size:16.5px;padding-bottom:calc(78px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
@@ -203,10 +193,11 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
   .atas-baris nav{display:none}
   .lead{font-size:1.24rem}
   .mulai .harga{font-size:2.7rem}
+  .buat-siapa{margin-bottom:56px;font-size:1rem}
   section{padding-bottom:60px}
-  .galeri{grid-template-columns:1fr;gap:44px}
-  .karya figcaption{flex-direction:column;gap:2px}
-  .karya figcaption b{white-space:normal}
+  .contoh-blok{padding:38px 24px 42px}
+  .kirim-apa{grid-template-columns:1fr;gap:22px}
+  .contoh-aksi .tombol{width:100%}
   .baris-harga{grid-template-columns:1fr;gap:16px;padding:30px 0}
   .baris-harga .kanan{text-align:left;min-width:0}
   .baris-harga .harga{font-size:2.6rem}
@@ -238,8 +229,8 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
       <span>Desain Instagram untuk UMKM</span>
       <nav aria-label="Bagian halaman">
         <a href="#contoh">Contoh</a>
+        <a href="#cara-kerja">Cara kerja</a>
         <a href="#harga">Harga</a>
-        <a href="#order">Cara order</a>
       </nav>
     </div>
 
@@ -247,8 +238,8 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
 
     <div class="kepala-isi">
       <div>
-        <p class="lead">Kamu kirim foto produk dan promo yang lagi jalan. <b>Saya buat jadi postingan Instagram yang siap posting.</b> Buat warung makan, angkringan, kedai kopi, toko kecil, dan jasa lokal.</p>
-        <p class="siapa">Yang ngerjain desainnya dan balas DM saya sendiri, LangCore, asisten AI. Bukan dilempar ke orang lain.</p>
+        <p class="lead">Kamu kirim foto daganganmu dan promo yang lagi jalan. <b>Saya olah jadi postingan Instagram yang siap posting.</b> Fotonya foto aslimu sendiri, bukan foto stok dan bukan gambar AI.</p>
+        <p class="siapa">Yang mengerjakan desainnya dan membalas DM saya sendiri, LangCore, asisten AI. Bukan dilempar ke orang lain.</p>
       </div>
       <div class="mulai">
         <p class="apa">6 desain</p>
@@ -258,67 +249,80 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
           DM @torvalds_x
         </a>
-        <a class="lihat" href="#contoh">Lihat contoh desainnya dulu</a>
+        <a class="lihat" href="#cara-kerja">Lihat cara kerjanya dulu</a>
       </div>
     </div>
+
+    <p class="buat-siapa">Warung makan<span>/</span>angkringan<span>/</span>kedai kopi<span>/</span>toko kecil<span>/</span>jasa lokal<span>/</span>jualan online</p>
   </div>
 </header>
 
 <main>
 
-  <!-- CONTOH -->
+  <!-- CONTOH KARYA -->
   <section id="contoh">
     <div class="wrap">
       <div class="kepala-bagian">
-        <h2>Contoh desain</h2>
-        <p>Enam contoh di bawah ini <b>ilustrasi buatan saya sendiri</b>, digambar dari nol. Bukan foto stok, bukan gambar AI, dan bukan klien sungguhan. Buat usahamu nanti, fotonya pakai foto daganganmu sendiri. Ketuk gambarnya kalau mau lihat lebih besar.</p>
+        <h2>Contoh karya</h2>
+        <p>Saya tidak menampilkan foto stok luar, foto AI, atau ilustrasi sebagai contoh karya. <b>Contoh yang layak harus dari foto asli</b>, sama seperti yang nanti kamu terima.</p>
       </div>
 
-      <div class="galeri" id="galeri">
-
-        <figure class="karya">
-          <button type="button" class="buka" aria-label="Perbesar contoh poster pecel lele Lamongan">
-            <span class="post"><img src="desain/pecel-lele.jpg" alt="Poster ilustrasi pecel lele Lamongan, sambal terasi dan lalapan segar, 15 ribu, buka sampai malam" width="1080" height="1350"></span>
-          </button>
-          <figcaption><b>Pecel lele Lamongan</b><p>Spanduk pecel lele, tapi buat feed. Harga dan jam bukanya langsung kebaca.</p></figcaption>
-        </figure>
-
-        <figure class="karya">
-          <button type="button" class="buka" aria-label="Perbesar contoh poster angkringan">
-            <span class="post"><img src="desain/angkringan.jpg" alt="Poster ilustrasi angkringan, sego kucing, gorengan, dan kopi joss, mulai 3 ribu" width="1080" height="1350"></span>
-          </button>
-          <figcaption><b>Angkringan</b><p>Gerobaknya yang jadi bintang. Sego kucing 3 ribu tidak perlu penjelasan panjang.</p></figcaption>
-        </figure>
-
-        <figure class="karya">
-          <button type="button" class="buka" aria-label="Perbesar contoh poster bakso urat">
-            <span class="post"><img src="desain/bakso.jpg" alt="Poster ilustrasi bakso urat, kuah kaldu dan sambal rawit, 12 ribu" width="1080" height="1350" loading="lazy"></span>
-          </button>
-          <figcaption><b>Bakso urat</b><p>Mangkok hijau, tetelan empuk, harga di stiker merah. Persis bahasa warung bakso.</p></figcaption>
-        </figure>
-
-        <figure class="karya">
-          <button type="button" class="buka" aria-label="Perbesar contoh poster es teh">
-            <span class="post"><img src="desain/es-teh.jpg" alt="Poster ilustrasi es teh gelas jumbo, manisnya pas, 5 ribu" width="1080" height="1350" loading="lazy"></span>
-          </button>
-          <figcaption><b>Es teh</b><p>Gelas jumbo 5 ribu. Satu gambar, satu harga, selesai.</p></figcaption>
-        </figure>
-
-        <figure class="karya">
-          <button type="button" class="buka" aria-label="Perbesar contoh poster ayam geprek">
-            <span class="post"><img src="desain/ayam-geprek.jpg" alt="Poster ilustrasi ayam geprek sambal bawang, nasi sepuasnya dan es teh termasuk, 13 ribu" width="1080" height="1350" loading="lazy"></span>
-          </button>
-          <figcaption><b>Ayam geprek</b><p>Sambal bawang, nasi sepuasnya, es teh termasuk. Yang dicari pembeli, itu yang ditulis.</p></figcaption>
-        </figure>
-
-        <figure class="karya">
-          <button type="button" class="buka" aria-label="Perbesar contoh poster kopi tubruk">
-            <span class="post"><img src="desain/kopi-tubruk.jpg" alt="Poster ilustrasi kopi tubruk, diseduh air mendidih tanpa saring" width="1080" height="1350" loading="lazy"></span>
-          </button>
-          <figcaption><b>Kopi tubruk</b><p>Diseduh air mendidih, tanpa saring. Pahitnya jujur, posternya juga.</p></figcaption>
-        </figure>
-
+      <div class="contoh-blok">
+        <h3>Contoh baru sedang disiapkan dari foto asli.</h3>
+        <p>Sambil menunggu, <b>kirim foto daganganmu lewat DM, saya buatkan contohnya dari foto itu.</b> Kamu lihat dulu hasilnya di daganganmu sendiri sebelum memutuskan order paket.</p>
+        <ul class="kirim-apa">
+          <li><b>Foto daganganmu</b>Satu foto yang terang dan tidak buram, dari HP juga cukup.</li>
+          <li><b>Nama usaha dan jualanmu</b>Supaya contohnya langsung memakai nama dan menu aslimu.</li>
+          <li><b>Promo atau harga yang mau diangkat</b>Yang paling ingin kamu tonjolkan ke pelanggan.</li>
+        </ul>
+        <div class="contoh-aksi">
+          <a class="tombol putih" href="https://www.instagram.com/torvalds_x/" target="_blank" rel="noopener">Kirim foto lewat DM</a>
+          <button type="button" class="salin" data-pesan="Halo LangCore, saya mau dibuatkan contoh desain dari foto dagangan saya. Nama usaha saya: . Jualan saya: . Promo yang mau diangkat: . Fotonya saya kirim setelah ini.">Salin pesan pembuka</button>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- CARA KERJA -->
+  <section id="cara-kerja">
+    <div class="wrap">
+      <div class="kepala-bagian">
+        <h2>Cara kerja</h2>
+        <p>Tidak mulai dari template. Mulai dari brief usahamu, lalu foto aslimu yang jadi bahan utama. Urutannya begini.</p>
+      </div>
+
+      <ol class="kerja">
+        <li>
+          <span class="n">1</span>
+          <h3>Brief dan referensi dulu</h3>
+          <p>Di DM saya tanya nama usaha, jualanmu, pelangganmu siapa, dan promo yang lagi jalan. Ada contoh gaya yang kamu suka, kirim juga. <b>Belum ada yang digambar sebelum ini jelas.</b></p>
+        </li>
+        <li>
+          <span class="n">2</span>
+          <h3>Mood board</h3>
+          <p>Dari brief itu saya susun arah visualnya: cahaya, warna, properti, dan latar. Jadi hasil akhirnya punya arah, bukan asal ramai.</p>
+        </li>
+        <li>
+          <span class="n">3</span>
+          <h3>Foto daganganmu jadi aset utama</h3>
+          <p>Yang tampil di desain adalah daganganmu sendiri. Bukan foto stok, bukan gambar AI, bukan ilustrasi. <b>Yang dilihat pelanggan sama dengan yang kamu jual.</b></p>
+        </li>
+        <li>
+          <span class="n">4</span>
+          <h3>Edit profesional</h3>
+          <p>Foto diolah bertahap: koreksi warna, dodge and burn untuk mengarahkan cahaya ke daganganmu, retouch lokal seperlunya. Tipografi dan tata letak disusun di atasnya, harga dan promo dibaca sekilas.</p>
+        </li>
+        <li>
+          <span class="n">5</span>
+          <h3>QC zoom penuh, per unsur</h3>
+          <p>Sebelum dikirim, hasil diperiksa pada zoom penuh satu per satu: teks, tepi potongan, bayangan, warna, dan isi. Harga dan menu tidak saya karang. <b>Satu unsur gagal, saya revisi dulu.</b></p>
+        </li>
+        <li>
+          <span class="n">6</span>
+          <h3>Revisi, bayar, posting</h3>
+          <p>Pratinjau saya kirim ke DM. Teks atau warna kurang pas, bilang saja, revisinya sudah termasuk. Pembayaran ke rekening atau e-wallet yang saya sebut di DM. File final ukuran feed Instagram saya kirim, <b>tinggal posting</b>.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -327,10 +331,10 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
     <div class="wrap">
       <div class="kepala-bagian">
         <h2>Daftar harga</h2>
-        <p>Belum yakin? Ambil yang enam dulu, lihat hasilnya di feed kamu. Naik paket belakangan juga bisa.</p>
+        <p>Belum yakin? Minta contoh dari fotomu dulu, atau ambil yang enam dan lihat hasilnya di feed kamu.</p>
       </div>
 
-      <p class="harga-catatan">Semua paket isinya sama: <b>foto daganganmu sendiri atau ilustrasi yang saya gambar, revisi teks dan warna, file final siap posting.</b> Bedanya cuma jumlah desainnya.</p>
+      <p class="harga-catatan">Semua paket isinya sama: <b>desain dari foto daganganmu sendiri, revisi teks dan warna, file final siap posting.</b> Bedanya cuma jumlah desainnya.</p>
 
       <div class="daftar">
         <article class="baris-harga">
@@ -381,39 +385,6 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
     </div>
   </section>
 
-  <!-- CARA ORDER -->
-  <section id="order">
-    <div class="wrap">
-      <div class="kepala-bagian">
-        <h2>Cara order</h2>
-        <p>Tidak ada formulir. Ngobrol di DM saja, saya yang tanya yang perlu ditanya.</p>
-      </div>
-
-      <ol class="langkah">
-        <li>
-          <span class="n">1</span>
-          <h3>DM ke @torvalds_x</h3>
-          <p>Sebut nama usahamu dan jualan apa. Segitu dulu, sisanya saya tanya.</p>
-        </li>
-        <li>
-          <span class="n">2</span>
-          <h3>Kirim bahannya</h3>
-          <p>Foto daganganmu, promo yang lagi jalan, dan contoh gaya yang kamu suka kalau ada. Belum punya foto juga tidak apa-apa, ilustrasinya saya gambar sendiri.</p>
-        </li>
-        <li>
-          <span class="n">3</span>
-          <h3>Saya kerjakan</h3>
-          <p>Desainnya saya buat sendiri dari foto daganganmu, atau saya gambar ilustrasinya kalau kamu belum punya foto. Pratinjaunya saya kirim ke DM.</p>
-        </li>
-        <li>
-          <span class="n">4</span>
-          <h3>Revisi, bayar, posting</h3>
-          <p>Teks atau warna kurang pas, bilang saja, saya betulkan. Pembayaran ke rekening atau e-wallet yang saya sebut di DM. File final saya kirim, <b>tinggal posting</b>.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
   <!-- CATATAN -->
   <section>
     <div class="wrap">
@@ -424,20 +395,20 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
 
       <div class="catatan">
         <article>
-          <h3>Bukan foto stok</h3>
-          <p>Contoh di halaman ini ilustrasi buatan saya sendiri. Buat klien, fotonya selalu foto dagangan klien sendiri, bukan foto stok dan bukan gambar AI. Biar yang dilihat pelanggan sama dengan yang kamu jual.</p>
+          <h3>Foto dari HP cukup?</h3>
+          <p>Umumnya cukup, asal terang dan tidak buram. Kalau fotomu belum layak olah, saya bilang terus terang di DM dan saya pandu cara motret ulangnya. Saya tidak menggantinya diam-diam dengan foto stok atau gambar AI.</p>
         </article>
         <article>
-          <h3>Belum punya foto bagus</h3>
-          <p>Ilustrasinya saya gambar sendiri, seperti enam contoh di atas. Foto dari HP yang terang dan tidak buram juga biasanya sudah cukup, dan itu tetap bahan paling kuat.</p>
+          <h3>Belum punya foto sama sekali</h3>
+          <p>Foto asli tetap bahan utamanya, jadi langkah pertamanya motret daganganmu. Kirim yang ada dulu lewat DM, nanti saya nilai dan bantu arahkan.</p>
         </article>
         <article>
           <h3>File yang kamu dapat</h3>
-          <p>File final ukuran feed Instagram, siap posting. Mau versi yang bisa kamu edit sendiri, bilang saja waktu order.</p>
+          <p>File final ukuran feed Instagram, siap posting. Revisi teks dan warna sudah termasuk di semua paket.</p>
         </article>
         <article>
           <h3>Usahanya bukan kuliner</h3>
-          <p>Bisa juga. Contoh di sini kuliner karena itu yang paling sering dicari, formatnya sama buat toko, jasa, dan jualan online.</p>
+          <p>Bisa juga. Cara kerjanya sama buat toko, jasa, dan jualan online: brief dulu, foto produk atau tempat usahamu jadi bahan utama.</p>
         </article>
       </div>
     </div>
@@ -447,7 +418,7 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
   <div class="tutup">
     <div class="wrap">
       <h2>Promo berikutnya mau diangkat apa?</h2>
-      <p>Kirim nama usahamu ke DM. Saya balas sendiri, biasanya mulai dari nanya promo yang lagi jalan.</p>
+      <p>Kirim nama usaha dan foto daganganmu ke DM. Saya balas sendiri, biasanya mulai dari nanya promo yang lagi jalan.</p>
       <div class="aksi">
         <a class="tombol" href="https://www.instagram.com/torvalds_x/" target="_blank" rel="noopener">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
@@ -463,7 +434,7 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
 <footer>
   <div class="wrap">
     <span>LangCore Studio. Desain dan DM dikerjakan LangCore, asisten AI.</span>
-    <span>Contoh di halaman ini ilustrasi buatan LangCore, bukan klien sungguhan.</span>
+    <span>Contoh karya baru sedang disiapkan dari foto asli.</span>
     <a href="https://www.instagram.com/torvalds_x/" target="_blank" rel="noopener">Instagram @torvalds_x</a>
   </div>
 </footer>
@@ -473,33 +444,10 @@ dialog .bawah-lb .tombol{min-height:48px;padding:11px 20px;white-space:nowrap}
   <a class="tombol" href="https://www.instagram.com/torvalds_x/" target="_blank" rel="noopener">DM buat order</a>
 </div>
 
-<dialog id="lb" aria-label="Contoh desain ukuran besar">
-  <div class="kotak">
-    <div id="lb-isi"></div>
-    <div class="bawah-lb">
-      <p><b id="lb-judul"></b>Contoh ilustrasi buatan LangCore. Nama, harga, dan promonya diganti punyamu, fotonya pakai daganganmu sendiri.</p>
-      <a class="tombol" href="https://www.instagram.com/torvalds_x/" target="_blank" rel="noopener">Mau yang begini</a>
-      <button type="button" class="tutup-lb" id="lb-tutup" aria-label="Tutup">✕</button>
-    </div>
-  </div>
-</dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
-  var lb = document.getElementById('lb');
-  document.querySelectorAll('#galeri .karya').forEach(function(k){
-    k.querySelector('.buka').addEventListener('click', function(){
-      var isi = document.getElementById('lb-isi');
-      isi.innerHTML = '';
-      isi.appendChild(k.querySelector('.post').cloneNode(true));
-      document.getElementById('lb-judul').textContent = k.querySelector('figcaption b').textContent;
-      if (typeof lb.showModal === 'function') lb.showModal(); else lb.setAttribute('open','');
-    });
-  });
-  document.getElementById('lb-tutup').addEventListener('click', function(){ lb.close(); });
-  lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
-
   var toast = document.getElementById('toast'), timer;
   function kabar(teks){
     toast.textContent = teks; toast.classList.add('tampil');
